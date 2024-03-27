@@ -1,7 +1,7 @@
 # Welcome to G5 wiki!
 
-# Our mission is to change city living for the better with the latest Internet of Things (IoT) tech. 
-## We're all about making cities smarter and greener by making technology a natural part of everyday life.
+Our mission is to change city living for the better with the latest Internet of Things (IoT) tech. 
+We're all about making cities smarter and greener by making technology a natural part of everyday life.
 
 
 
