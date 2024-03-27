@@ -5,6 +5,7 @@ I. Long-Term Vision:
    2. Idea Origination.
    3. Purpose/Values/Mission.
    4. Key questions.
+
 II. Strategy with Ethical Impacts and Ethical Safeguards.
    1. OKRs.
    2. Metrics.
