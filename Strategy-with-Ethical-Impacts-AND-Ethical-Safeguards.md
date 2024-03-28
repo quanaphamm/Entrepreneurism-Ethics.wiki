@@ -68,39 +68,39 @@ Objective 1: Supercharge the Environment Network.
 K1: Set up IoT sensors in at least 2 cities to monitor air and noise by mid-2025.
 
 Ethical Impacts/Issues:
-- Privacy Concerns: Collecting data through IoT sensors may raise privacy concerns among residents if their personal information or activities are inadvertently captured.
-- Data Security: Ensuring the security of the data collected by the IoT sensors is crucial to prevent unauthorized access or misuse, which could potentially compromise individuals' privacy.
-- Data Bias: There could be biases in the data collected by the sensors, leading to inaccuracies or unfair outcomes, particularly if certain demographic groups are underrepresented in the data collection process.
+Privacy Concerns: Collecting data through IoT sensors may raise privacy concerns among residents if their personal information or activities are inadvertently captured.
+Data Security: Ensuring the security of the data collected by the IoT sensors is crucial to prevent unauthorized access or misuse, which could potentially compromise individuals' privacy.
+Data Bias: There could be biases in the data collected by the sensors, leading to inaccuracies or unfair outcomes, particularly if certain demographic groups are underrepresented in the data collection process.
 
 K2: Partner with at least 2 agencies for data sharing by 2026.
 
 Ethical Impacts/Issues:
-- Data Ownership: Clarifying ownership rights and responsibilities regarding shared data is essential to ensure fairness and prevent exploitation or misuse of data by either party.
-- Transparency: Transparency in data sharing agreements is necessary to build trust and ensure that stakeholders are aware of how their data will be used and shared.
-- Consent: Obtaining informed consent from individuals whose data is being shared is crucial to uphold their rights and autonomy in the data sharing process.
+Data Ownership: Clarifying ownership rights and responsibilities regarding shared data is essential to ensure fairness and prevent exploitation or misuse of data by either party.
+Transparency: Transparency in data sharing agreements is necessary to build trust and ensure that stakeholders are aware of how their data will be used and shared.
+Consent: Obtaining informed consent from individuals whose data is being shared is crucial to uphold their rights and autonomy in the data sharing process.
 
 K3: Kick-off at least one public project by 2027.
 
 Ethical Impacts/Issues:
-- Community Engagement: Ensuring meaningful engagement with the community in the planning and implementation of public projects is essential to address their needs and preferences and avoid potential negative impacts on marginalized groups.
-- Equity: Ensuring equitable access to the benefits of public projects and mitigating any potential negative impacts on vulnerable communities is crucial to promote social justice and fairness.
-- Environmental Impact: Assessing and mitigating the environmental impact of public projects is essential to minimize harm to ecosystems and biodiversity and promote sustainable development.
+Community Engagement: Ensuring meaningful engagement with the community in the planning and implementation of public projects is essential to address their needs and preferences and avoid potential negative impacts on marginalized groups.
+Equity: Ensuring equitable access to the benefits of public projects and mitigating any potential negative impacts on vulnerable communities is crucial to promoting social justice and fairness.
+Environmental Impact: Assessing and mitigating the environmental impact of public projects is essential to minimize harm to ecosystems and biodiversity and promote sustainable development.
 
 Objective 2: Crafting AI for Public Safety.
 
 K1: Develop a smart AI for security aiming for 60% accuracy by 2025 and 90% by 2028.
 
 Ethical Impacts/Issues:
-- Bias in AI: Ensuring that the AI system is trained on diverse and representative data to mitigate biases that could lead to unfair or discriminatory outcomes, particularly in the context of security and law enforcement.
-- Accountability: Establishing mechanisms for accountability and transparency in the decision-making process of the AI system to ensure that errors or biases can be identified and addressed.
-- Surveillance Concerns: Addressing concerns about the potential for increased surveillance and infringement on individuals' privacy rights with the deployment of AI-powered security systems.
+Bias in AI: Ensuring that the AI system is trained on diverse and representative data to mitigate biases that could lead to unfair or discriminatory outcomes, particularly in the context of security and law enforcement.
+Accountability: Establishing mechanisms for accountability and transparency in the decision-making process of the AI system to ensure that errors or biases can be identified and addressed.
+Surveillance Concerns: Addressing concerns about the potential for increased surveillance and infringement on individuals' privacy rights by deploying AI-powered security systems.
 
 K2: Create a community-based safety system aiming for 40% faster emergency responses by 2028.
 
 Ethical Impacts/Issues:
-- Equity: Ensuring that the benefits of the community-based safety system are accessible to all members of the community, including marginalized groups, and addressing any disparities in access or outcomes.
-- Trust and Transparency: Building trust through transparent communication about the functioning and limitations of the safety system and involving community members in decision-making processes related to its implementation.
-- Data Security: Safeguarding the security and privacy of data collected by the safety system to prevent unauthorized access or misuse and protect individuals' rights and autonomy.
+Equity: Ensuring that the benefits of the community-based safety system are accessible to all members of the community, including marginalized groups, and addressing any disparities in access or outcomes.
+Trust and Transparency: Building trust through transparent communication about the functioning and limitations of the safety system and involving community members in decision-making processes related to its implementation.
+Data Security: Safeguarding the security and privacy of data collected by the safety system to prevent unauthorized access or misuse and protect individuals' rights and autonomy.
 
 Objective 3: The Backbone of Smart City Data.
 
@@ -155,9 +155,7 @@ Ethical Safeguards:
 K3: Kick-off at least one public project by 2027.
 
 Ethical Safeguards:
-- Engage with communities affected by the project to ensure their voices are heard and their rights respected.
-- Conduct thorough impact assessments to identify and mitigate potential negative consequences on human rights.
-- Prioritize transparency and accountability in project planning and implementation.
+Engage with communities affected by the project to ensure their voices are heard and their rights respected. Conduct thorough impact assessments to identify and mitigate potential negative consequences on human rights. Prioritize transparency and accountability in project planning and implementation.
 
 Objective 2: Crafting AI for Public Safety.
 
