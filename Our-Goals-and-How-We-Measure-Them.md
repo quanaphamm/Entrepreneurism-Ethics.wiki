@@ -6,8 +6,7 @@
    K3: Kick-off at least one public project by 2027. We'll look at how many projects we've got going or completed.
 
 2. Objective 2: Crafting AI for Public Safety.
-   K1: Develop a smart AI for security that's on point in spotting dangers, aiming for 60% accuracy by 2025 and 90% by 2028. We’ll measure this by how  
-       well the AI spots real dangers.
+   K1: Develop a smart AI for security that's on point in spotting dangers, aiming for 60% accuracy by 2025 and 90% by 2028. We’ll measure this by how   well the AI spots real dangers.
    K2: Create a community-based safety system, aiming for 40% faster emergency responses by 2028. We'll check this by comparing how quick responses are 
        before and after our tech.
 
