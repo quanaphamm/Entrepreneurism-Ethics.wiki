@@ -1,3 +1,5 @@
+![](https://co.mouser.com/images/microsites/cloud-analysis-environmental-sensors-theme.jpg)
+
 # Welcome to G5 wiki!
 
 Our mission is to change city living for the better with the latest Internet of Things (IoT) tech. 
