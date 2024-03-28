@@ -16,6 +16,7 @@
        before and after our tech.
 
 3. Objective 3: The Backbone of Smart City Data.
+
    K1: Get our platform to handle data from over 100,000 IoT devices at once by 2027. We’ll track this by our platform’s data handling capacity.
 
    K2: Get 60% of the country's cities to use our platform by 2030. We’ll see how many cities are on board.
