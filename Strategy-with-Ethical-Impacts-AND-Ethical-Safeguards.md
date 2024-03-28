@@ -123,16 +123,16 @@ Objective 4: Rock the National Market.
 K1: Grow our share in the national smart city market by 30% by 2029.
 
 Ethical Impacts/Issues:
-- Market Competition: Promoting fair competition in the smart city market to prevent monopolistic practices and ensure that diverse stakeholders have opportunities to participate and innovate.
-- Economic Equity: Considering the potential impact of market growth on economic equity and addressing any disparities in access to opportunities and resources among different market players.
-- Social Responsibility: Fostering a culture of social responsibility and ethical business practices within the smart city industry to prioritize societal well-being and sustainability alongside profit motives.
+Market Competition: Promoting fair competition in the smart city market to prevent monopolistic practices and ensure that diverse stakeholders have opportunities to participate and innovate.
+Economic Equity: Considering the potential impact of market growth on economic equity and addressing any disparities in access to opportunities and resources among different market players.
+Social Responsibility: Fostering a culture of social responsibility and ethical business practices within the smart city industry to prioritize societal well-being and sustainability alongside profit motives.
 
 K2: Win at least 5 big awards in the smart city tech space by 2030.
 
 Ethical Impacts/Issues:
-- Recognition Criteria: Ensuring that award criteria prioritize ethical considerations such as social impact, environmental sustainability, and community engagement, in addition to technological innovation and business success.
-- Industry Standards: Using awards as a platform to promote industry-wide adoption of ethical standards and best practices in smart city technology development and deployment.
-- Accountability: Using awards as an opportunity to hold companies accountable for their actions and encourage transparency and responsibility in the smart city industry.
+Recognition Criteria: Ensuring that award criteria prioritize ethical considerations such as social impact, environmental sustainability, and community engagement, in addition to technological innovation and business success.
+Industry Standards: Using awards as a platform to promote industry-wide adoption of ethical standards and best practices in smart city technology development and deployment.
+Accountability: Using awards as an opportunity to hold companies accountable for their actions and encourage transparency and responsibility in the smart city industry.
 
 ### C.4 Ethical Safeguards.
 
@@ -155,7 +155,9 @@ Regularly audit data-sharing practices to ensure compliance with ethical standar
 K3: Kick-off at least one public project by 2027.
 
 Ethical Safeguards:
-Engage with communities affected by the project to ensure their voices are heard and their rights respected. Conduct thorough impact assessments to identify and mitigate potential negative consequences on human rights. Prioritize transparency and accountability in project planning and implementation.
+Engage with communities affected by the project to ensure their voices are heard and their rights respected. 
+Conduct thorough impact assessments to identify and mitigate potential negative consequences on human rights. 
+Prioritize transparency and accountability in project planning and implementation.
 
 Objective 2: Crafting AI for Public Safety.
 
@@ -169,14 +171,16 @@ Ensure transparency in AI algorithms and decision-making processes to build trus
 K2: Create a community-based safety system aiming for 40% faster emergency responses by 2028.
 
 Ethical Safeguards:
-Prioritize user consent and data privacy in system design and operation. Establish clear protocols for handling sensitive information and ensure data is only used for its intended purpose. Regularly assess the impact of the safety system on human rights, particularly the right to privacy and freedom of movement.
+Prioritize user consent and data privacy in system design and operation. Establish clear protocols for handling sensitive information and ensure data is only used for its intended purpose. 
+Regularly assess the impact of the safety system on human rights, particularly the right to privacy and freedom of movement.
 
 Objective 3: The Backbone of Smart City Data.
 
 K1: Get our platform to handle data from over 100,000 IoT devices at once by 2027.
 
 Ethical Safeguards:
-Implement robust data protection measures, including encryption and access controls, to safeguard user privacy. Establish clear data governance policies to ensure responsible data handling and mitigate the risk of misuse or unauthorized access. Prioritize transparency and accountability in platform operations to build trust with users and stakeholders.
+Implement robust data protection measures, including encryption and access controls, to safeguard user privacy. Establish clear data governance policies to ensure responsible data handling and mitigate the risk of misuse or unauthorized access. 
+Prioritize transparency and accountability in platform operations to build trust with users and stakeholders.
 
 K2: Get 60% of the country's cities to use our platform by 2030.
 
