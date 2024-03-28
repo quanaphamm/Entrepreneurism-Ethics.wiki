@@ -141,16 +141,16 @@ Objective 1: Supercharge the Environment Network.
 K1: Set up IoT sensors in at least 2 cities to monitor air and noise by mid-2025.
 
 Ethical Safeguards:
-- Obtain informed consent from individuals whose data is collected.
-- Ensure data anonymity and minimize the risk of re-identification.
-- Regularly review data collection practices to ensure they respect individual autonomy and minimize negative impacts.
+Obtain informed consent from individuals whose data is collected.
+Ensure data anonymity and minimize the risk of re-identification.
+Regularly review data collection practices to ensure they respect individual autonomy and minimize negative impacts.
 
 K2: Partner with at least 2 agencies for data sharing by 2026.
 
 Ethical Safeguards:
-- Establish clear data-sharing agreements that prioritize user privacy and consent.
-- Implement robust data encryption and access controls to protect sensitive information.
-- Regularly audit data-sharing practices to ensure compliance with ethical standards.
+Establish clear data-sharing agreements that prioritize user privacy and consent.
+Implement robust data encryption and access controls to protect sensitive information.
+Regularly audit data-sharing practices to ensure compliance with ethical standards.
 
 K3: Kick-off at least one public project by 2027.
 
@@ -162,9 +162,9 @@ Objective 2: Crafting AI for Public Safety.
 K1: Develop a smart AI for security aiming for 60% accuracy by 2025 and 90% by 2028.
 
 Ethical Safeguards:
-- Implement bias detection and mitigation strategies to ensure fairness and avoid discriminatory outcomes.
-- Establish mechanisms for individuals to challenge AI decisions and seek redress for errors or injustices.
-- Ensure transparency in AI algorithms and decision-making processes to build trust and accountability.
+Implement bias detection and mitigation strategies to ensure fairness and avoid discriminatory outcomes.
+Establish mechanisms for individuals to challenge AI decisions and seek redress for errors or injustices.
+Ensure transparency in AI algorithms and decision-making processes to build trust and accountability.
 
 K2: Create a community-based safety system aiming for 40% faster emergency responses by 2028.
 
@@ -181,18 +181,24 @@ Implement robust data protection measures, including encryption and access contr
 K2: Get 60% of the country's cities to use our platform by 2030.
 
 Ethical Safeguards:
-Respect data sovereignty and ensure that cities retain control over their data and decision-making processes. Prioritize accessibility and inclusivity in platform design to ensure all cities, regardless of size or resources, can benefit. Regularly assess the impact of the platform on human rights, particularly the right to privacy and freedom of expression.
+Respect data sovereignty and ensure that cities retain control over their data and decision-making processes. 
+Prioritize accessibility and inclusivity in platform design to ensure all cities, regardless of size or resources, can benefit. 
+Regularly assess the impact of the platform on human rights, particularly the right to privacy and freedom of expression.
 
 Objective 4: Rock the National Market.
 
 K1: Grow our share in the national smart city market by 30% by 2029.
 
 Ethical Safeguards:
-Avoid anti-competitive practices and promote fair market competition to protect consumer choice and innovation. Prioritize partnerships with organizations that uphold ethical business practices and respect human rights. Regularly assess the impact of market growth on human rights, particularly the right to decent work and economic opportunity.
+Avoid anti-competitive practices and promote fair market competition to protect consumer choice and innovation. 
+Prioritize partnerships with organizations that uphold ethical business practices and respect human rights. 
+Regularly assess the impact of market growth on human rights, particularly the right to decent work and economic opportunity.
 
 K2: Win at least 5 big awards in the smart city tech space by 2030.
 
 Ethical Safeguards:
-Ensure award submissions highlight ethical considerations such as social impact, privacy protection, and inclusivity. Commit to ongoing adherence to ethical standards in all award-winning projects and initiatives. Use awards as a platform to promote ethical practices and raise awareness of human rights issues in the smart city tech space.
+Ensure award submissions highlight ethical considerations such as social impact, privacy protection, and inclusivity. 
+Commit to ongoing adherence to ethical standards in all award-winning projects and initiatives. 
+Use awards as a platform to promote ethical practices and raise awareness of human rights issues in the smart city tech space.
 
 
