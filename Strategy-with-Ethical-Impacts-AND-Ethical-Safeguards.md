@@ -1,4 +1,4 @@
-#C1-2 OKRs:
+# C1-2 OKRs:
 1. Objective 1: Supercharge the Environment Network.
 
    K1: Set up IoT sensors in at least 2 cities to monitor air and noise by mid-2025. 
@@ -61,7 +61,7 @@
  
        Key Result Metric: Number of prestigious awards won in the smart city tech space by 2030.
 
-##C.3 Ethical Impacts/Issues.
+## C.3 Ethical Impacts/Issues.
 
 1. Privacy Concerns.
    Using IoT, a lot of cameras and sensors will be utilized. These technologies can gather a lot of information, which can give people the impression that they’re constantly being monitored by others. Since it makes people feel like they’re losing their sense of personal space, this might be a huge concern. It is crucial to consider who has access to all of this information and whether or not they may misuse it. 
@@ -72,7 +72,7 @@
 3. Job Displacement.
    IoT can most likely take the place of existing occupations. This implies that many individuals may lose their jobs as a result of automation and technology taking over jobs that were previously carried out by humans. Thus, we must come up with a solution to be accountable for the individuals whose employment could be in jeopardy. 
 
-###C.4 Ethical Safeguards.
+### C.4 Ethical Safeguards.
 
 1. Human rights.
     Informed consent, respect for autonomy, and consideration for the individual impact.
