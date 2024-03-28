@@ -171,40 +171,30 @@ Ethical Safeguards:
 K2: Create a community-based safety system aiming for 40% faster emergency responses by 2028.
 
 Ethical Safeguards:
-- Prioritize user consent and data privacy in system design and operation.
-- Establish clear protocols for handling sensitive information and ensure data is only used for its intended purpose.
-- Regularly assess the impact of the safety system on human rights, particularly the right to privacy and freedom of movement.
+Prioritize user consent and data privacy in system design and operation. Establish clear protocols for handling sensitive information and ensure data is only used for its intended purpose. Regularly assess the impact of the safety system on human rights, particularly the right to privacy and freedom of movement.
 
 Objective 3: The Backbone of Smart City Data.
 
 K1: Get our platform to handle data from over 100,000 IoT devices at once by 2027.
 
 Ethical Safeguards:
-- Implement robust data protection measures, including encryption and access controls, to safeguard user privacy.
-- Establish clear data governance policies to ensure responsible data handling and mitigate the risk of misuse or unauthorized access.
-- Prioritize transparency and accountability in platform operations to build trust with users and stakeholders.
+Implement robust data protection measures, including encryption and access controls, to safeguard user privacy. Establish clear data governance policies to ensure responsible data handling and mitigate the risk of misuse or unauthorized access. Prioritize transparency and accountability in platform operations to build trust with users and stakeholders.
 
 K2: Get 60% of the country's cities to use our platform by 2030.
 
 Ethical Safeguards:
-- Respect data sovereignty and ensure that cities retain control over their data and decision-making processes.
-- Prioritize accessibility and inclusivity in platform design to ensure all cities, regardless of size or resources, can benefit.
-- Regularly assess the impact of the platform on human rights, particularly the right to privacy and freedom of expression.
+Respect data sovereignty and ensure that cities retain control over their data and decision-making processes. Prioritize accessibility and inclusivity in platform design to ensure all cities, regardless of size or resources, can benefit. Regularly assess the impact of the platform on human rights, particularly the right to privacy and freedom of expression.
 
 Objective 4: Rock the National Market.
 
 K1: Grow our share in the national smart city market by 30% by 2029.
 
 Ethical Safeguards:
-- Avoid anti-competitive practices and promote fair market competition to protect consumer choice and innovation.
-- Prioritize partnerships with organizations that uphold ethical business practices and respect human rights.
-- Regularly assess the impact of market growth on human rights, particularly the right to decent work and economic opportunity.
+Avoid anti-competitive practices and promote fair market competition to protect consumer choice and innovation. Prioritize partnerships with organizations that uphold ethical business practices and respect human rights. Regularly assess the impact of market growth on human rights, particularly the right to decent work and economic opportunity.
 
 K2: Win at least 5 big awards in the smart city tech space by 2030.
 
 Ethical Safeguards:
-- Ensure award submissions highlight ethical considerations such as social impact, privacy protection, and inclusivity.
-- Commit to ongoing adherence to ethical standards in all award-winning projects and initiatives.
-- Use awards as a platform to promote ethical practices and raise awareness of human rights issues in the smart city tech space.
+Ensure award submissions highlight ethical considerations such as social impact, privacy protection, and inclusivity. Commit to ongoing adherence to ethical standards in all award-winning projects and initiatives. Use awards as a platform to promote ethical practices and raise awareness of human rights issues in the smart city tech space.
 
 
