@@ -1,7 +1,7 @@
 ![](https://co.mouser.com/images/microsites/cloud-analysis-environmental-sensors-theme.jpg)
 
 # Welcome to G5 wiki!
-A>
+## A
 G5 specializes in providing a comprehensive suite of IoT devices tailored to enhance urban efficiency, safety, and sustainability through seamless technology integration. Our products cover various aspects of urban infrastructure, each designed to optimize functionality and interaction with data systems.
 
 In the realm of traffic management, our Smart Traffic Lights leverage radar sensors and cameras to collect real-time traffic data. Utilizing edge computing capabilities, these lights adjust signals instantaneously, improving traffic flow and reducing congestion. Complementing this, our Vehicle Detection Sensors, installed beneath road surfaces, monitor traffic density and communicate this data via LoRaWAN to central traffic management systems for efficient routing and planning.
