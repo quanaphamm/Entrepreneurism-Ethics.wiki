@@ -18,6 +18,7 @@ Environmental monitoring efforts are supported by our Air Pollution Monitors and
 
 
 [1] Zigbee is a wireless tech for smart devices, good for low-power, short-range communication. It's used in things like smart lights and thermostats to connect and be controlled remotely.
+
 [2] The LoRaWAN protocol is a Low Power Wide Area Networking (LPWAN) communication protocol that functions on LoRa. LoRaWAN has been recognized as an international standard for low power wide area networking.
 
 
