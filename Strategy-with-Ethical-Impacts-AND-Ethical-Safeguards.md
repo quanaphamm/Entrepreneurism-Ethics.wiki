@@ -1,65 +1,38 @@
-# C1-2 OKRs:
-1. Objective 1: Supercharge the Environment Network.
+# C1 OKRs:
 
-   K1: Set up IoT sensors in at least 2 cities to monitor air and noise by mid-2025. 
+**Objective 1**: Enhance Environmental Monitoring Network
 
-        We'll measure this by checking how much of our sensor network is up and running.
-        
-       Key Result Metric: Number of IoT sensors deployed in target cities by mid-2025.
+Our first goal is to significantly improve the environmental monitoring systems in major cities. Specifically, by mid-2025, we aim to have advanced IoT sensors fully operational in Oakland and San Francisco to closely monitor air quality and noise levels. We’ll regularly check the status and functionality of these sensors to ensure they are providing accurate and reliable data.
 
-   K2: Partner with at least 2 agencies for data sharing by 2026. 
+Key Milestone 1: We are setting up several IoT sensors in Oakland and San Francisco. Our progress will be measured by counting the total number of fully operational sensors in these cities by mid-2025.
 
-        We'll track this by counting our agency partners.
-        
-        Key Result Metric: Number of signed data-sharing agreements with agencies by 2026.
+Additionally, we plan to collaborate on data utilization. By 2026, we hope to establish partnerships with at least two agencies, such as the Environmental Protection Agency (EPA) and local government health departments, to share and utilize the environmental data collected.
 
-   K3: Kick-off at least one public project by 2027. 
+Key Milestone 2: Our success in this area will be tracked through the number of formal data-sharing agreements we have signed with these agencies by 2026.
 
-        We'll look at how many projects we've got going or completed.
-     
-        Key Result Metric: Number of public projects initiated or completed by 2027.
+Finally, we plan to initiate at least one public project by 2027 that uses the data gathered from our IoT sensors to address urban environmental issues directly.
 
-2. Objective 2: Crafting AI for Public Safety.
+Key Milestone 3: We will evaluate our effectiveness by the number of public projects related to environmental improvement launched by the end of 2027.
 
-   K1: Develop a smart AI for security that's on point in spotting dangers, aiming for 60% accuracy by 2025 and 90% by 2028. 
+**Objective 2**: Develop AI for Public Safety
 
-       We’ll measure this by how well the AI spots real dangers.
+Our second objective is to create a highly accurate AI system for public safety, beginning with its ability to detect potential dangers. By 2025, we aim for this AI to achieve 60% accuracy in threat detection, improving to 90% by 2028.
 
-       Key Result Metric: Accuracy rate of the AI system in spotting real dangers, measured as a percentage.
+Key Milestone 1: The effectiveness of the AI will be assessed based on its accuracy percentage in real-time danger identification, tracked through simulations and real-world deployments in pilot areas.
 
-   K2: Create a community-based safety system, aiming for 40% faster emergency responses by 2028. 
+We are also committed to enhancing emergency response times with a new AI-driven, community-based safety system. By 2028, our goal is to reduce average emergency response times by 40%, particularly in cities like Chicago and Houston where response times are currently below average.
 
-       We'll check this by comparing how quick responses are before and after our tech.
+Key Milestone 2: Progress will be monitored by comparing emergency response times before and after the implementation of our AI system in these cities.
 
-       Key Result Metric: Reduction in average emergency response time compared to baseline, measured as a percentage.
+**Objective 3**: Build a Robust Smart City Data Platform
 
-3. Objective 3: The Backbone of Smart City Data.
+For our third objective, we aim to upgrade our data handling capabilities to manage inputs from over 100,000 IoT devices simultaneously by 2027. This will involve scaling our existing infrastructure and possibly integrating new cloud-based technologies.
 
-   K1: Get our platform to handle data from over 100,000 IoT devices at once by 2027. 
+Key Milestone 1: We will track this goal by monitoring the maximum number of IoT devices our platform can process at any given time.
 
-       We’ll track this by our platform’s data handling capacity.
+Moreover, by 2030, we plan for 60% of U.S. cities to adopt our smart city platform. This includes large metropolitan areas as well as smaller cities interested in smart technology, focusing on regions like the Northeastern U.S. and California due to their high density and tech readiness.
 
-       Key Result Metric: Data handling capacity of the platform, measured in terms of the maximum number of IoT devices it can process simultaneously.
-
-   K2: Get 60% of the country's cities to use our platform by 2030. 
-
-       We’ll see how many cities are on board.
-
-       Key Result Metric: Percentage of cities in the country utilizing the platform by 2030.
-
-4. Objective 4: Rock the National Market.
-
-   K1: Grow our share in the national smart city market by 30% by 2029. 
-
-       We'll measure this by how much our market share bumps up.
-   
-       Key Result Metric: Percentage increase in market share compared to the baseline by 2029.
-
-   K2: Win at least 5 big awards in the smart city tech space by 2030. 
-
-       We’ll count our shiny awards.
- 
-       Key Result Metric: Number of prestigious awards won in the smart city tech space by 2030.
+Key Milestone 2: We will measure our success based on the percentage of cities in these regions that have implemented our platform by 2030.
 
 ## C.3 Ethical Impacts/Issues.
 
