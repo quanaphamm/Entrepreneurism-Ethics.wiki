@@ -22,6 +22,8 @@
     4. Ethical Safeguards.
 
 
-## ITEM 2: Cultural Policy ITEM 3: Ethics Policy 
+## ITEM 2: Cultural Policy 
+
+### ITEM 3: Ethics Policy 
 
 
