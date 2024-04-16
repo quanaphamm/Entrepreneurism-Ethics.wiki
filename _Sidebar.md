@@ -1,4 +1,4 @@
-# ITEM 1: Ethical Business Plan
+# ITEM 1: Ethical Business Plan - Home page
 
  I. Long-Term Vision:
 
