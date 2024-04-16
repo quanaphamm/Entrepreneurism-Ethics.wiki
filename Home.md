@@ -19,4 +19,5 @@ Environmental monitoring is supported by Air Pollution Monitors and Water Qualit
 Together, these systems work in concert to create a safer, more efficient, and sustainable urban environment, demonstrating G5’s commitment to pioneering smart city solutions.
 
 [1]: Zibee: a low-power wireless mesh network standard targeted at battery-powered devices in wireless control and monitoring applications.
+
 [2]: LoRaWAN: The LoRa Alliance describes LoRaWAN as, "a Low Power, Wide Area (LPWA) networking protocol designed to wirelessly connect battery operated 'things' to the internet in regional, national or global networks, and targets key Internet of Things (IoT) requirements such as bi-directional communication, end-to-end security, ...
