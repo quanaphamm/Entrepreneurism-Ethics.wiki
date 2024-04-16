@@ -24,6 +24,12 @@
 
 ## ITEM 2: Cultural Policy 
 
+    A. Core Values.
+   
+    B. Motivation.
+
+    C. Summary.
+
 ### ITEM 3: Ethics Policy 
 
 
