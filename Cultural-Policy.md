@@ -4,7 +4,7 @@ At G5 Technologies, our ethos is deeply rooted in a set of core values and drive
 ***
 
 
-**A. CORE VALUES**
+# **A. CORE VALUES**
 
 At G5 Technologies, our core values reflect the essence of who we are as a company and how we engage with the world around us. These values are deeply integrated into every layer of our operation, guiding us as we tackle the challenges of urban living through technology. We strive to ensure that these values resonate in every project, interaction, and decision we make.
 Our dedication to innovation is fundamental. We're not just chasing the next technological breakthrough; we're looking to redefine how cities can become more livable and efficient. This starts with our traffic management solutions, where we use smart traffic lights and vehicle detection sensors to alleviate congestion and improve navigation in urban areas. By applying edge computing, these systems analyze and react to real-time conditions, demonstrating our commitment to dynamic and intelligent solutions. Similarly, our energy management systems use real-time data to help urban residents conserve energy and reduce costs, showing our innovation in making everyday life easier and more sustainable.
@@ -16,7 +16,7 @@ Through these core values, G5 Technologies seeks to create a positive impact in 
 ***
 
 
-**B. Motivation**
+## **B. Motivation**
 
 
 At G5 Technologies, the driving forces behind our work are encapsulated by our deep-seated passions and our considered apprehensions. These emotions shape the ethos of our company and guide our everyday practices as well as our strategic decisions. They influence how we approach challenges, innovate solutions, and interact with the communities we aim to serve.
@@ -35,7 +35,7 @@ Another major concern is the possibility of disconnecting from the communities w
 
 ***
 
-**C. SUMMARY**
+### **C. SUMMARY**
 
  1. Innovative.
  2. Ethical.
