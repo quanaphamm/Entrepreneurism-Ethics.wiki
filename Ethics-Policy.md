@@ -27,3 +27,27 @@ We believe in the importance of staying connected to the communities we serve an
 
 Finally, our policy underscores the responsible use of all technologies we develop. This means conducting thorough risk assessments for potential ethical issues such as surveillance concerns or AI biases and implementing proactive strategies to mitigate these risks. Our team is trained regularly on ethical practices and the implications of new technologies to ensure that everyone at G5 Technologies acts responsibly and with full awareness of the impact of their work.
 
+
+***
+## **B. Board.**
+
+
+**Dr. Kate Darling**
+Current Position: Research Specialist at MIT Media Lab and a leading expert on ethical considerations in robotics and AI.
+
+Relevance to G5 Technologies:
+Dr. Kate Darling's work in the intersection of technology, ethics, and policy, particularly her research on how society integrates emerging technologies, makes her an invaluable asset to G5 Technologies. She specializes in ethical development and implementation of artificial intelligence and robotics, which aligns with our utilization of AI in public safety tools and traffic management systems. Her insights will help ensure that our deployments enhance urban living while respecting privacy and promoting equitable benefits across diverse urban populations.
+
+**Dr. Ruha Benjamin**
+Current Position: Professor of African American Studies at Princeton University, specializing in the impact of technology on social and racial divides.
+
+Relevance to G5 Technologies:
+Dr. Ruha Benjamin's expertise in examining the social dimensions of technology and her critical views on the 'New Jim Code' (technology design that perpetuates inequality) are extremely pertinent to ensuring G5 Technologies’ solutions are developed with an inclusive framework. Her guidance can help the company avoid biases in AI algorithms used in our surveillance and monitoring technologies, and promote a more equitable approach to technological development in urban settings.
+
+**Timnit Gebru**
+Current Position: Former co-lead of Google's Ethical AI Team and currently an influential advocate for diversity in technology and ethical considerations in AI.
+
+Relevance to G5 Technologies:
+Timnit Gebru is well-known for her critical research on bias in AI and the ethical challenges of automated technologies, which directly complements G5 Technologies’ commitment to ethical AI usage. Her experience at Google and her ongoing advocacy work provide robust insights into the practical challenges and solutions for deploying AI responsibly in urban environments. Gebru's expertise will be critical in advising G5 Technologies on developing and implementing unbiased, fair, and ethical AI systems within our public safety and traffic management solutions.
+
+These individuals bring a deep understanding of technology ethics, AI, and societal impacts that will be crucial for guiding G5 Technologies through the complexities of smart city innovations. Their diverse experiences and ethical stances will help ensure that our technologies are not only innovative but also socially responsible and inclusive.
