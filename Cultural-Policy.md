@@ -33,6 +33,8 @@ Conversely, our fears motivate us to approach our work with caution and responsi
 
 Another major concern is the possibility of disconnecting from the communities we serve. In an industry that's often criticized for its detachment from real-world impacts, we are acutely conscious of the need to remain grounded in the practicalities of urban life. This fear drives us to maintain open lines of communication with urban residents and planners, ensuring that our projects align closely with their needs and realities. It pushes us to keep our operations transparent and our objectives aligned with those of the community, reinforcing trust and fostering a true sense of partnership.
 
+***
+
 **C. SUMMARY**
 
  1. Innovative.
