@@ -74,6 +74,8 @@ Project Development Metrics: By 2030, the development of five joint projects wit
 
 ### C.3 Ethical Impacts/Issues.
 
+***
+
 **Objective 1:** Enhance Urban Traffic Management in Oakland and San Francisco
 
 Privacy Concerns:
@@ -103,6 +105,8 @@ AI systems used in public safety and environmental monitoring must be designed t
 
 
 #### C.4 Ethical Safeguards.
+
+***
 
 **Objective 1:** Enhance Urban Traffic Management in Oakland and San Francisco
 
