@@ -13,8 +13,12 @@ Sustainability at G5 Technologies goes beyond environmental conservation. It enc
 Inclusivity is key to how we develop and deploy our technology. We are committed to designing products that are accessible to everyone, regardless of their economic or social status. This includes making sure that our public safety enhancements, like AI-enhanced CCTV and drone surveillance systems, are used in ways that respect all community members' rights and dignity. By involving diverse groups in our design and testing processes, we ensure that our technologies meet a wide range of needs and perspectives, which helps in creating safer, more inclusive urban spaces.
 Through these core values, G5 Technologies seeks to create a positive impact in the urban landscapes of tomorrow. By weaving innovation, integrity, sustainability, and inclusivity into the fabric of our company, we aim to not only succeed as a business but to improve the quality of city life globally. These values guide our approach to developing technologies that are not only effective but also ethical and equitable, ensuring that our contributions to urban development are beneficial for all.
 
+***
+
 
 **B. Motivation**
+
+***
 
 At G5 Technologies, the driving forces behind our work are encapsulated by our deep-seated passions and our considered apprehensions. These emotions shape the ethos of our company and guide our everyday practices as well as our strategic decisions. They influence how we approach challenges, innovate solutions, and interact with the communities we aim to serve.
 
