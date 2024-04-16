@@ -18,7 +18,6 @@ Through these core values, G5 Technologies seeks to create a positive impact in 
 
 **B. Motivation**
 
-***
 
 At G5 Technologies, the driving forces behind our work are encapsulated by our deep-seated passions and our considered apprehensions. These emotions shape the ethos of our company and guide our everyday practices as well as our strategic decisions. They influence how we approach challenges, innovate solutions, and interact with the communities we aim to serve.
 
