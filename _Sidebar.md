@@ -32,4 +32,8 @@
 
 ### ITEM 3: Ethics Policy 
 
+    A. Core Values.
+
+    B. Board.
+
 
