@@ -1,5 +1,7 @@
 # C1 OKRs:
 
+***
+
 **Objective 1**: Enhance Urban Traffic Management in Oakland and San Francisco
 
 Our goal is to revolutionize traffic management in Oakland and San Francisco by mid-2025 by installing advanced Smart Traffic Lights and Vehicle Detection Sensors. These devices use radar sensors and cameras to collect real-time data, which edge computing processes immediately to optimize traffic signals and reduce congestion effectively.
@@ -53,6 +55,8 @@ Data Security and Privacy Compliance: We will rigorously adhere to the "Digital 
 Key Milestone 2: By 2030, we aim to develop five specific joint projects with agencies such as the Oakland Office of Public Safety, the San Francisco Department of Emergency Management, and the EPA, utilizing data from our AI CCTV, Drone Systems, and environmental sensors. These projects will focus on enhancing urban safety, improving emergency response times, reducing environmental pollution, monitoring public health, and optimizing traffic management in Oakland and San Francisco. We will set clear goals for each initiative, regularly review progress, and adjust strategies to ensure successful implementation and measurable impact on public safety and environmental health.
 
 ## C.2: Metrics.
+
+***
 
 **Objective 1**: Enhance Urban Traffic Management in Oakland and San Francisco
 
