@@ -35,7 +35,7 @@ How do we mix top-notch development with doing the right thing? This question is
 
 Our goal is to revolutionize traffic management in Oakland and San Francisco by mid-2025 by installing advanced Smart Traffic Lights and Vehicle Detection Sensors. These devices use radar sensors and cameras to collect real-time data, which edge computing processes immediately to optimize traffic signals and reduce congestion effectively.
 
-    Key Milestone 1: We aim to have at least 100 Smart Traffic Lights and 200 Vehicle Detection Sensors fully operational in each city by 2025 to track our progress effectively.
+    Key Milestone 1: We aim to have at least 100 Smart Traffic Lights and 200 Vehicle Detection Sensors fully operational in each city by 2025 to track our progress effectively.    
 
 For this objective to succeed, we have strategic partnerships and compliance strategies in place:
 
@@ -45,13 +45,17 @@ Installation Permits and Compliance Licensing: Necessary "Right-of-Way" permits 
 
 Data Integration Agreements: We plan to finalize at least two data-sharing and operational agreements with these city transportation agencies by 2026 to enhance system coordination and efficiency.
 
-     Key Milestone 2: By the end of 2026, we aim to finalize at least three significant data-sharing and operational agreements with major transportation agencies in Oakland and San Francisco, specifically with the Oakland Department of Transportation (ODOT), the San Francisco Municipal Transportation Agency (SFMTA), and potentially the Bay Area Rapid Transit (BART) for wider area integration. These agreements are vital for achieving a coordinated traffic management strategy across the region and will include detailed plans for technical integration and data sharing—utilizing standardized, secure data formats and protocols to ensure system compatibility and data privacy. Under these partnerships, G5 Technologies will handle ongoing maintenance and updates of the IoT devices, as well as provide necessary technical support and training to agency staff. In turn, the city agencies will integrate this data into their operations and oversee any required infrastructure modifications. Additionally, regular meetings and joint task forces will be established to monitor system performance and respond to any operational challenges, ensuring robust and resilient traffic management operations.
+    Key Milestone 2: By the end of 2026, we aim to finalize at least three significant data-sharing and operational agreements with major transportation agencies in Oakland and San Francisco, specifically with the Oakland Department of Transportation (ODOT), the San Francisco Municipal Transportation Agency (SFMTA), and potentially the Bay Area Rapid Transit (BART) for wider area integration. These agreements are vital for achieving a coordinated traffic management strategy across the region and will include detailed plans for technical integration and data sharing—utilizing standardized, secure data formats and protocols to ensure system compatibility and data privacy. Under these partnerships, G5 Technologies will handle ongoing maintenance and updates of the IoT devices, as well as provide necessary technical support and training to agency staff. In turn, the city agencies will integrate this data into their operations and oversee any required infrastructure modifications. Additionally, regular meetings and joint task forces will be established to monitor system performance and respond to any operational challenges, ensuring robust and resilient traffic management operations.
+
+     
 
   **Objective 2:** Optimize Energy Management Systems in Oakland and San Francisco
 
 We will install Smart Meters and Energy-Saving Sensors across numerous residential and commercial properties in Oakland and San Francisco by 2027. These devices will monitor utility usage and transmit data to utility providers, thereby improving billing accuracy and promoting energy conservation.
 
+
     Key Milestone 1: Our target is to install 300 Smart Meters and 300 Energy-Saving Sensors in each city by 2027.
+
 
 Collaborations and legal permissions for this project include:
 
@@ -63,14 +67,16 @@ Technology Installation Firms: Skilled local firms will assist in setting up our
 
 Licensing Requirements: All our devices will adhere to FCC regulations to prevent interference with other wireless communications.
 
-    Key Milestone 2: We aim to reduce energy usage in Oakland and San Francisco by 20% by 2028 through strategic deployment of Smart Meters and Energy-Saving Sensors. Our approach includes establishing a baseline of current energy usage, continuously monitoring data via advanced analytics to optimize energy efficiency, and conducting a comparative analysis at the end of 2028 to assess the impact. We will adjust our strategies based on six-month review intervals and final data comparisons to ensure we meet our reduction target, documenting our findings and making necessary strategy adjustments to achieve this goal.
+
+     Key Milestone 2: We aim to reduce energy usage in Oakland and San Francisco by 20% by 2028 through strategic deployment of Smart Meters and Energy-Saving Sensors. Our approach includes establishing a baseline of current energy usage, continuously monitoring data via advanced analytics to optimize energy efficiency, and conducting a comparative analysis at the end of 2028 to assess the impact. We will adjust our strategies based on six-month review intervals and final data comparisons to ensure we meet our reduction target, documenting our findings and making necessary strategy adjustments to achieve this goal.
+   
 
   **Objective 3:** Advance Public Safety and Environmental Monitoring in Oakland and San Francisco
 
 By 2027, we plan to enhance public safety and environmental monitoring with AI-Enhanced CCTV cameras, Drone Surveillance Systems, and environmental sensors. These tools will provide essential data for emergency response and proactive safety measures.
 
-     Key Milestone 1: We expect to have at least 50 AI CCTV systems, 30 Drone Systems, and 50 environmental sensors active in each city by 2027.
-
+    Key Milestone 1: We expect to have at least 50 AI CCTV systems, 30 Drone Systems, and 50 environmental sensors active in each city by 2027.
+     
 Partnerships and Licensing Details:
 
 Federal and Local Agency Collaboration: We are coordinating with the EPA and local safety departments to use the data from our devices effectively.
@@ -81,8 +87,10 @@ Technology Integration Contractors: Expert contractors will be employed to insta
 
 Data Security and Privacy Compliance: We will rigorously adhere to the "Digital Security and Privacy Act" to protect all collected data.
 
-     Key Milestone 2: By 2030, we aim to develop five specific joint projects with agencies such as the Oakland Office of Public Safety, the San Francisco Department of Emergency Management, and the EPA, utilizing data from our AI CCTV, Drone Systems, and environmental sensors. These projects will focus on enhancing urban safety, improving emergency response times, reducing environmental pollution, monitoring public health, and optimizing traffic management in Oakland and San Francisco. We will set clear goals for each initiative, regularly review progress, and adjust strategies to ensure successful implementation and measurable impact on public safety and environmental health.
+    Key Milestone 2: By 2030, we aim to develop five specific joint projects with agencies such as the Oakland Office of Public Safety, the San Francisco Department of Emergency Management, and the EPA, utilizing data from our AI CCTV, Drone Systems, and environmental sensors. These projects will focus on enhancing urban safety, improving emergency response times, reducing environmental pollution, monitoring public health, and optimizing traffic management in Oakland and San Francisco. We will set clear goals for each initiative, regularly review progress, and adjust strategies to ensure successful implementation and measurable impact on public safety and environmental health.
 
+
+     
   ## C.2: Metrics.
 
      **Objective 1:**  Enhance Urban Traffic Management in Oakland and San Francisco   
