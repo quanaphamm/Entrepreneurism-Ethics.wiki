@@ -31,7 +31,7 @@ How do we mix top-notch development with doing the right thing? This question is
 ***
  ##  C.1: OKRs.
 
-    **Objective 1:** Enhance Urban Traffic Management in Oakland and San Francisco
+    Objective 1: Enhance Urban Traffic Management in Oakland and San Francisco
 
 Our goal is to revolutionize traffic management in Oakland and San Francisco by mid-2025 by installing advanced Smart Traffic Lights and Vehicle Detection Sensors. These devices use radar sensors and cameras to collect real-time data, which edge computing processes immediately to optimize traffic signals and reduce congestion effectively.
 
