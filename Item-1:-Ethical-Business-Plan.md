@@ -1,6 +1,4 @@
-# A. Company Name: 
-
-   G5 Technologies.
+# A. Company Name: G5 Technologies.   
 
 # B. Long-Term Vision Statement.
 
