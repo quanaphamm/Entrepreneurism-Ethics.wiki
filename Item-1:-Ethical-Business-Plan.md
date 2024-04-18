@@ -84,8 +84,9 @@ Data Security and Privacy Compliance: We will rigorously adhere to the "Digital 
      Key Milestone 2: By 2030, we aim to develop five specific joint projects with agencies such as the Oakland Office of Public Safety, the San Francisco Department of Emergency Management, and the EPA, utilizing data from our AI CCTV, Drone Systems, and environmental sensors. These projects will focus on enhancing urban safety, improving emergency response times, reducing environmental pollution, monitoring public health, and optimizing traffic management in Oakland and San Francisco. We will set clear goals for each initiative, regularly review progress, and adjust strategies to ensure successful implementation and measurable impact on public safety and environmental health.
 
   ## C.2: Metrics.
-     **Objective 1:** Enhance Urban Traffic Management in Oakland and San Francisco
-   
+
+     **Objective 1:**  Enhance Urban Traffic Management in Oakland and San Francisco   
+
        We have 3 metrics:
 
 Installation Metrics: By the end of 2025, the installation of 100 Smart Traffic Lights and 200 Vehicle Detection Sensors in each city will be measured by the completion rate. The installation progress will be tracked monthly and will need to stay on schedule to reach 100% completion by the deadline. Operational 
@@ -94,7 +95,9 @@ Efficiency Metrics: Once operational, the effectiveness of the Smart Traffic Lig
 
 Partnership and Compliance Metrics: Success in strategic partnerships and compliance will be evaluated by the timely obtaining of all necessary permits by mid-2025 and the finalization of at least three data-sharing agreements by the end of 2026. These will be tracked through a checklist of required permits and agreements, with each item checked off as completed.
 
+
     **Objective 2:** Optimize Energy Management Systems in Oakland and San Francisco
+
 
       We have 3 metrics:
 
@@ -105,7 +108,9 @@ Energy Reduction Metrics: The primary measure of success will be the reduction o
 
 Regulatory Compliance Metrics: Compliance with FCC regulations and local permits will be continuously monitored through regular audits and updates from installation teams and legal advisors to ensure that all equipment meets necessary standards without causing interference.
 
+
     ** Objective 3:** Advance Public Safety and Environmental Monitoring in Oakland and San Francisco
+
 
        We have 3 metrics:
 
@@ -115,9 +120,11 @@ Operational Effectiveness Metrics: The effectiveness of the public safety and en
 
 Project Development Metrics: By 2030, the development of five joint projects with local agencies will be assessed based on the successful launch and integration of these initiatives. Success will be determined by meeting the set goals for enhancing urban safety and environmental health, as documented in quarterly progress reviews and final assessments.
 
+
   ## C.3 Ethical Impacts/Issues.
 
      **Objective 1:** Enhance Urban Traffic Management in Oakland and San Francisco
+
 
 Privacy Concerns: The use of Smart Traffic Lights and Vehicle Detection Sensors involves the collection and processing of vast amounts of data, potentially including identifiable details about vehicles and their movements. This raises significant privacy concerns. For instance, without stringent safeguards, there is a risk that this data could be misused for surveillance purposes or accessed by unauthorized parties, compromising individual privacy rights. 
 
@@ -125,7 +132,9 @@ Data Bias: Another ethical issue is the potential for data bias in traffic manag
 
 Transparency and Accountability: There needs to be clear transparency regarding how data is collected, used, and shared within the partnerships established with city transportation agencies. Without open communication and accountability, residents may distrust the implementation and effectiveness of these technologies, leading to resistance and potential non-compliance with traffic regulations influenced by the system.
 
+
    **Objective 2**: Optimize Energy Management Systems in Oakland and San Francisco
+
 
 Consumer Consent and Autonomy: The installation of Smart Meters and Energy-Saving Sensors involves monitoring utility usage in private residences and businesses. A significant ethical concern is whether sufficient consent is obtained from consumers for this level of monitoring. There is also the risk of infringing on personal autonomy where individuals may feel they are being forced to alter their energy usage habits due to constant monitoring. 
 
@@ -133,13 +142,16 @@ Accuracy and Fair Billing: While one of the goals is to improve billing accuracy
 
 Economic Impact: The push towards energy conservation could disproportionately affect low-income households if not managed carefully. For instance, these households might struggle with the upfront costs of adapting to new technologies or could be penalized more heavily by dynamic pricing schemes during peak periods, exacerbating economic disparities.
 
-**Objective 3:** Advance Public Safety and Environmental Monitoring in Oakland and San Francisco
+
+  **Objective 3:** Advance Public Safety and Environmental Monitoring in Oakland and San Francisco
+
 
 Surveillance and Civil Liberties: The extensive use of AI CCTV, Drone Surveillance Systems, and environmental sensors can significantly increase the capability for public surveillance. This raises ethical concerns related to civil liberties, particularly regarding the potential for over-surveillance and the erosion of public spaces where individuals can remain anonymous. 
 
 Data Security and Misuse: With the collection of sensitive environmental and public safety data, there is a critical need to ensure that data security measures are robust. The risk of data breaches or misuse could have severe implications for public trust and safety, potentially leading to the manipulation or exploitation of surveillance data. 
 
 Bias in AI and Algorithmic Decision-Making: AI systems used in public safety and environmental monitoring must be designed to avoid bias. There is a concern that these systems might develop biased algorithms based on skewed training data, which could lead to discriminatory practices. For example, facial recognition technology in CCTV cameras might misidentify individuals from certain racial or ethnic groups at a higher rate, leading to unfair treatment or undue scrutiny.
+
 
   ## C.4 Ethical Safeguards.
 
