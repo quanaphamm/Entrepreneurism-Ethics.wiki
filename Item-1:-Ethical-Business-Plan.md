@@ -47,10 +47,9 @@ Installation Permits and Compliance Licensing: Necessary "Right-of-Way" permits 
 Data Integration Agreements: We plan to finalize at least two data-sharing and operational agreements with these city transportation agencies by 2026 to enhance system coordination and efficiency.
 
 **Key Milestone 2:** By the end of 2026, we aim to finalize at least three significant data-sharing and operational agreements with major transportation agencies in Oakland and San Francisco, specifically with the Oakland Department of Transportation (ODOT), the San Francisco Municipal Transportation Agency (SFMTA), and potentially the Bay Area Rapid Transit (BART) for wider area integration. These agreements are vital for achieving a coordinated traffic management strategy across the region and will include detailed plans for technical integration and data sharing—utilizing standardized, secure data formats and protocols to ensure system compatibility and data privacy. Under these partnerships, G5 Technologies will handle ongoing maintenance and updates of the IoT devices, as well as provide necessary technical support and training to agency staff. In turn, the city agencies will integrate this data into their operations and oversee any required infrastructure modifications. Additionally, regular meetings and joint task forces will be established to monitor system performance and respond to any operational challenges, ensuring robust and resilient traffic management operations.
-
      
 
-  **Objective 2:** Optimize Energy Management Systems in Oakland and San Francisco
+**Objective 2:** Optimize Energy Management Systems in Oakland and San Francisco
 
 We will install Smart Meters and Energy-Saving Sensors across numerous residential and commercial properties in Oakland and San Francisco by 2027. These devices will monitor utility usage and transmit data to utility providers, thereby improving billing accuracy and promoting energy conservation.
 
@@ -95,11 +94,11 @@ Data Security and Privacy Compliance: We will rigorously adhere to the "Digital 
 
 We have 3 metrics:
 
-Installation Metrics: By the end of 2025, the installation of 100 Smart Traffic Lights and 200 Vehicle Detection Sensors in each city will be measured by the completion rate. The installation progress will be tracked monthly and will need to stay on schedule to reach 100% completion by the deadline. Operational 
+Installation Metrics: By the end of 2025, each city is expected to have installed 100 Smart Traffic Lights and 200 Vehicle Detection Sensors. The progress of these installations will be monitored monthly to ensure that all equipment is in place by the deadline. This regular monitoring helps to promptly address any delays and ensures the installations are completed on time.
 
-Efficiency Metrics: Once operational, the effectiveness of the Smart Traffic Lights and Vehicle Detection Sensors will be evaluated based on the reduction in average traffic congestion times. This will be measured using the data collected by these devices, comparing average traffic stop times and overall traffic fluidity before and after installation. 
+Operational Efficiency Metrics: Once the Smart Traffic Lights and Vehicle Detection Sensors are active, their success will be judged by how much they decrease traffic waiting times. The assessment will compare traffic data from before and after the devices were installed to see if traffic is moving more smoothly and quickly. A significant reduction in waiting times and smoother traffic flow will indicate that the systems are working effectively.
 
-Partnership and Compliance Metrics: Success in strategic partnerships and compliance will be evaluated by the timely obtaining of all necessary permits by mid-2025 and the finalization of at least three data-sharing agreements by the end of 2026. These will be tracked through a checklist of required permits and agreements, with each item checked off as completed.
+Partnership and Compliance Metrics: The effectiveness of partnerships and adherence to regulations will be evaluated by whether all required permits are obtained by mid-2025 and at least three data-sharing agreements are in place by the end of 2026. These steps will be tracked through a checklist, ensuring each requirement is met on time. This organized approach ensures compliance with legal standards and strengthens cooperative relationships.
 
 **Objective 2:** Optimize Energy Management Systems in Oakland and San Francisco
 
@@ -113,7 +112,7 @@ Energy Reduction Metrics: The primary measure of success will be the reduction o
 Regulatory Compliance Metrics: Compliance with FCC regulations and local permits will be continuously monitored through regular audits and updates from installation teams and legal advisors to ensure that all equipment meets necessary standards without causing interference.
 
 
-** Objective 3:** Advance Public Safety and Environmental Monitoring in Oakland and San Francisco
+**Objective 3:** Advance Public Safety and Environmental Monitoring in Oakland and San Francisco
 
 We have 3 metrics:
 
