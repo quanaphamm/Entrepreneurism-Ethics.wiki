@@ -2,7 +2,7 @@
 
 # Welcome to G5 wiki!
 Group 5: Lance Casimiro, Khuong Duong, Minh Nguyen, Quan Pham
-# ABOUT US!!!!!!
+# ABOUT US!
 G5 is dedicated to improving urban living with a robust selection of IoT devices designed to enhance city efficiency, safety, and environmental sustainability. Our extensive product range includes smart traffic systems, energy management tools, public safety equipment, and environmental monitors, all integrated seamlessly with cutting-edge technology to optimize urban infrastructure functionality and data interaction.
 
 In traffic management, our offerings include Smart Traffic Lights and Vehicle Detection Sensors. The Smart Traffic Lights use radar sensors and cameras to capture real-time traffic data, which is then processed by edge computing to adjust signals immediately, thus easing traffic flow and reducing jams. The Vehicle Detection Sensors are embedded under road surfaces to gauge traffic density, with data relayed to traffic controllers via the LoRaWAN protocol for smarter routing decisions.
