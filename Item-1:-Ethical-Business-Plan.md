@@ -22,15 +22,18 @@
 
   ## 4. Key Questions.
 
-** Can our tech really shake up city life? **
+
+**Can our tech really shake up city life? **
 
 This is key to our approach, making sure our tech is not just advanced, but also useful and good for society. We aim to focus on developments that really improve life in cities.
+
 
 **What makes us excited about innovating? **
 
 Thinking about this question keeps our excitement and purpose alive in our work. It reminds us to stick to what we love about tech, like solving tough problems, building sustainable stuff, or just loving the buzz of innovation.
 
-**How do we mix top-notch development with doing the right thing? **
+
+**How do we mix top-notch development with doing the right thing?**
 
 This question is important for innovating responsibly. It helps us stay aware of how our tech affects society, the environment, and ethics, making sure our progress is thoughtful and aware of bigger impacts.
 
