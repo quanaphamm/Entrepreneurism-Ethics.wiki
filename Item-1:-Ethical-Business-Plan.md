@@ -29,7 +29,7 @@
 This is key to our approach, making sure our tech is not just advanced, but also useful and good for society. We aim to focus on developments that really improve life in cities.
 
 
-**What makes us excited about innovating? **
+What makes us excited about innovating?
 
 
 Thinking about this question keeps our excitement and purpose alive in our work. It reminds us to stick to what we love about tech, like solving tough problems, building sustainable stuff, or just loving the buzz of innovation.
