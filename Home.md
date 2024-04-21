@@ -1,6 +1,7 @@
 ![](https://co.mouser.com/images/microsites/cloud-analysis-environmental-sensors-theme.jpg)
 
 # Welcome to G5 wiki!
+Group 5: Lance Casimiro, Khuong Duong, Minh Nguyen, Quan Pham
 # ABOUT US!!!!!!
 G5 is dedicated to improving urban living with a robust selection of IoT devices designed to enhance city efficiency, safety, and environmental sustainability. Our extensive product range includes smart traffic systems, energy management tools, public safety equipment, and environmental monitors, all integrated seamlessly with cutting-edge technology to optimize urban infrastructure functionality and data interaction.
 
