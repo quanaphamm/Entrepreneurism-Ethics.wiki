@@ -23,7 +23,8 @@
   ## 4. Key Questions.
 
 
-**Can our tech really shake up city life? **
+**Can our tech really shake up city life?**
+
 
 This is key to our approach, making sure our tech is not just advanced, but also useful and good for society. We aim to focus on developments that really improve life in cities.
 
